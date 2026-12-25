@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Capacity Cockpit mark: a bicycle wheel whose twelve spokes show used minutes">
+  <rect width="240" height="240" rx="36" fill="#14213D"/>
+  <circle cx="120" cy="126" r="74" fill="none" stroke="#F7F3EA" stroke-width="10"/>
+  <circle cx="120" cy="126" r="44" fill="none" stroke="#2A9D8F" stroke-width="18" stroke-dasharray="150 126" stroke-linecap="butt" transform="rotate(-90 120 126)"/>
+  <g stroke="#F7F3EA" stroke-width="4" stroke-linecap="round">
+    <line x1="120" y1="126" x2="120" y2="60"/>
+    <line x1="120" y1="126" x2="158" y2="88"/>
+    <line x1="120" y1="126" x2="170" y2="126"/>
+    <line x1="120" y1="126" x2="158" y2="164"/>
+    <line x1="120" y1="126" x2="120" y2="192"/>
+    <line x1="120" y1="126" x2="82" y2="164"/>
+    <line x1="120" y1="126" x2="70" y2="126"/>
+    <line x1="120" y1="126" x2="82" y2="88"/>
+  </g>
+  <circle cx="120" cy="126" r="9" fill="#E9C46A"/>
+  <g fill="#E9C46A">
+    <rect x="32" y="34" width="40" height="8" rx="4"/>
+    <rect x="164" y="34" width="44" height="8" rx="4"/>
+  </g>
+  <text x="120" y="220" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#C9D6E8">CAPACITY</text>
+</svg>

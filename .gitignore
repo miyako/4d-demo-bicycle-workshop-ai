@@ -1,0 +1,27 @@
+# 4D data, logs and derived files
+[dD][aA][tT][aA]/
+Logs/
+DerivedData/
+Libraries/
+userPreferences.*/
+
+# System files
+.DS_Store
+ehthumbs.db
+Thumbs.db
+
+# Tools provisioned by the 4D skills
+/tools/4dcatalog/
+/tools/4dform/
+/tools/4dlsp/
+/tools/4dcompile-errors/
+/tools/4dcli/
+
+# Staged components
+/Components/
+
+# Compiler generated
+Resources/*.lproj/syntax*.json
+
+# Runtime output
+output/

@@ -1,0 +1,155 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 760,
+	"windowMinHeight": 520,
+	"windowMaxWidth": 760,
+	"windowMaxHeight": 520,
+	"events": [
+		"onLoad",
+		"onClick"
+	],
+	"windowTitle": "Capacity Cockpit - Operator field guide",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"tbg": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 760,
+					"height": 520,
+					"fill": "#F7F3EA",
+					"borderStyle": "none"
+				},
+				"tbar": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 760,
+					"height": 64,
+					"fill": "#14213D",
+					"borderStyle": "none"
+				},
+				"ttitle": {
+					"type": "text",
+					"left": 24,
+					"top": 18,
+					"width": 410,
+					"height": 28,
+					"text": "OPERATOR FIELD GUIDE",
+					"fontSize": 18,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"tlabel": {
+					"type": "input",
+					"left": 470,
+					"top": 20,
+					"width": 260,
+					"height": 24,
+					"dataSource": "Form.stepLabel",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "#14213D",
+					"stroke": "#C9D6E8",
+					"fontSize": 12,
+					"textAlign": "right",
+					"multiline": "no"
+				},
+				"tname": {
+					"type": "input",
+					"left": 32,
+					"top": 90,
+					"width": 696,
+					"height": 34,
+					"dataSource": "Form.title",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fontSize": 20,
+					"fontWeight": "bold",
+					"stroke": "#14213D",
+					"multiline": "no",
+					"fill": "#F7F3EA"
+				},
+				"tbody": {
+					"type": "input",
+					"left": 32,
+					"top": 140,
+					"width": 696,
+					"height": 290,
+					"dataSource": "Form.body",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"multiline": "yes",
+					"borderStyle": "none",
+					"fontSize": 14,
+					"stroke": "#1B1B1B",
+					"fill": "#F7F3EA"
+				},
+				"tback": {
+					"type": "button",
+					"left": 32,
+					"top": 460,
+					"width": 120,
+					"height": 36,
+					"text": "◀  Back",
+					"style": "regular",
+					"events": [
+						"onClick"
+					]
+				},
+				"tnext": {
+					"type": "button",
+					"left": 164,
+					"top": 460,
+					"width": 120,
+					"height": 36,
+					"text": "Next  ▶",
+					"style": "regular",
+					"defaultButton": true,
+					"events": [
+						"onClick"
+					]
+				},
+				"tfinish": {
+					"type": "button",
+					"left": 296,
+					"top": 460,
+					"width": 140,
+					"height": 36,
+					"text": "Finish",
+					"style": "regular",
+					"events": [
+						"onClick"
+					]
+				},
+				"treset": {
+					"type": "button",
+					"left": 604,
+					"top": 460,
+					"width": 120,
+					"height": 36,
+					"text": "Restart guide",
+					"style": "toolbar",
+					"events": [
+						"onClick"
+					]
+				}
+			}
+		}
+	]
+}

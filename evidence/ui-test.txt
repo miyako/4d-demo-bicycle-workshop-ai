@@ -1,0 +1,7 @@
+init queue=4
+onselect id=1 card=EDITING BW-1001
+place status=placed queue=3 statusText=Placed BW-1001 with Mara Okafor on 2026-12-25. 150 min remain.
+complete status=done
+create status=created id=8
+update status=updated queue=4
+toggle cardOpen=False

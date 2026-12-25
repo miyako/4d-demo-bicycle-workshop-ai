@@ -1,0 +1,27 @@
+Project/Sources/catalog.4DCatalog:2: I/O warning : failed to load "http://www.4d.com/dtd/2007/base.dtd": No such file or directory
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+                                                             ^
+catalog-dtd exit=0
+schema /Users/miyako/.copilot/repos/copilot-worktrees/skills/miyako-probable-sniffle/4d-skills/schemas/4dform/formsSchema.json: ok
+
+instance Project/Sources/Forms/Cockpit/form.4DForm: ok
+schema /Users/miyako/.copilot/repos/copilot-worktrees/skills/miyako-probable-sniffle/4d-skills/schemas/4dform/formsSchema.json: ok
+
+instance Project/Sources/Forms/Tutorial/form.4DForm: ok
+schema /Users/miyako/.copilot/repos/copilot-worktrees/skills/miyako-probable-sniffle/4d-skills/schemas/4dform/formsSchema.json: ok
+
+instance Project/Sources/Forms/Report/form.4DForm: ok
+NOTE: no menus.json under . -- menu bar check skipped
+3 form(s) audited, 0 finding(s)
+layout Cockpit:
+  VISUAL OVERLAPS  (containers such as rectangles, group boxes and tabs ignored)
+────────────────────────────────────────────────────────────────
+  none
+layout Tutorial:
+  VISUAL OVERLAPS  (containers such as rectangles, group boxes and tabs ignored)
+────────────────────────────────────────────────────────────────
+  none
+layout Report:
+  VISUAL OVERLAPS  (containers such as rectangles, group boxes and tabs ignored)
+────────────────────────────────────────────────────────────────
+  none

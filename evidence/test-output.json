@@ -1,0 +1,22 @@
+{
+	"ok": true,
+	"checks": [
+		"seed=seeded version=1",
+		"place90=placed remaining=150",
+		"place120=placed remaining=30",
+		"warn60=warning overBy=30 remaining=30",
+		"noMechanic=error",
+		"reschedule60=placed remainingTomorrow=180",
+		"requeued120=placed",
+		"complete120=done",
+		"completeQueuedScheduledGuard=done",
+		"mara used=210 remaining=30 state=TIGHT",
+		"report totals line present=True",
+		"invalidEmptyCustomer=error",
+		"invalidDuration=error",
+		"validCreate=created",
+		"completeQueued=error",
+		"delete=deleted",
+		"jobCountBefore=7 after=7"
+	]
+}

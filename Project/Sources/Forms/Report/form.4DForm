@@ -1,0 +1,98 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 820,
+	"windowMinHeight": 620,
+	"windowMaxWidth": 820,
+	"windowMaxHeight": 620,
+	"events": [
+		"onLoad",
+		"onClick"
+	],
+	"windowTitle": "Capacity Cockpit - Remaining capacity report",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"rbg": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 820,
+					"height": 620,
+					"fill": "#F7F3EA",
+					"borderStyle": "none"
+				},
+				"rbar": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 820,
+					"height": 64,
+					"fill": "#14213D",
+					"borderStyle": "none"
+				},
+				"rtitle": {
+					"type": "text",
+					"left": 24,
+					"top": 18,
+					"width": 500,
+					"height": 28,
+					"text": "REMAINING CAPACITY REPORT",
+					"fontSize": 18,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"rtext": {
+					"type": "input",
+					"left": 28,
+					"top": 84,
+					"width": 764,
+					"height": 470,
+					"dataSource": "Form.reportText",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": true,
+					"hideFocusRing": true,
+					"multiline": "yes",
+					"borderStyle": "none",
+					"fontSize": 12,
+					"stroke": "#1B1B1B",
+					"fill": "#FFFFFF"
+				},
+				"rcopy": {
+					"type": "button",
+					"left": 28,
+					"top": 568,
+					"width": 180,
+					"height": 34,
+					"text": "Copy report",
+					"style": "regular",
+					"events": [
+						"onClick"
+					]
+				},
+				"rclose": {
+					"type": "button",
+					"left": 220,
+					"top": 568,
+					"width": 120,
+					"height": 34,
+					"text": "Close",
+					"style": "regular",
+					"defaultButton": true,
+					"events": [
+						"onClick"
+					]
+				}
+			}
+		}
+	]
+}
