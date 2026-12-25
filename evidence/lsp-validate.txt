@@ -1,7 +1,7 @@
 tool4d-lsp-stdio: using configured tool4d at /Applications/4D 21.3 LTS (100719)/tool4d.app/Contents/MacOS/tool4d
-tool4d-lsp-stdio: listening for tool4d on 127.0.0.1:49678
-tool4d-lsp-stdio: executing /Applications/4D 21.3 LTS (100719)/tool4d.app/Contents/MacOS/tool4d "--project=/Users/miyako/Documents/GitHub/4d-brief-challenges/2026-12-25/apps/bicycle-workshop/Project/CapacityCockpit.4DProject" "--lsp=49678" "--skip-onstartup" "--dataless"
-tool4d-lsp-stdio: tool4d connected from 127.0.0.1:49681
+tool4d-lsp-stdio: listening for tool4d on 127.0.0.1:50066
+tool4d-lsp-stdio: executing /Applications/4D 21.3 LTS (100719)/tool4d.app/Contents/MacOS/tool4d "--project=/Users/miyako/Documents/GitHub/4d-brief-challenges/2026-12-25/apps/bicycle-workshop/Project/CapacityCockpit.4DProject" "--lsp=50066" "--skip-onstartup" "--dataless"
+tool4d-lsp-stdio: tool4d connected from 127.0.0.1:50070
 tool4d-lsp-stdio: validate: will check uri=file:///Users/miyako/Documents/GitHub/4d-brief-challenges/2026-12-25/apps/bicycle-workshop/Project/Sources/Methods/App_Boot.4dm
 tool4d-lsp-stdio: validate: will check uri=file:///Users/miyako/Documents/GitHub/4d-brief-challenges/2026-12-25/apps/bicycle-workshop/Project/Sources/Methods/Cockpit_CardBody.4dm
 tool4d-lsp-stdio: validate: will check uri=file:///Users/miyako/Documents/GitHub/4d-brief-challenges/2026-12-25/apps/bicycle-workshop/Project/Sources/Methods/Cockpit_CardFromRow.4dm

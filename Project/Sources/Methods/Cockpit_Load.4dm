@@ -3,6 +3,11 @@
 var $state : Object
 var $row : Object
 var $found : Boolean
+var $mechID : Integer
+$mechID:=0
+If ($form.selMechanic#Null)
+	$mechID:=Num($form.selMechanic.id)
+End if
 $state:=Cockpit_State($form.dayKey)
 $form.dayLabel:=$state.dayLabel
 $form.queue:=$state.queue
@@ -17,6 +22,9 @@ $form.footerText:="Remaining = capacity − (scheduled + completed minutes). Que
 // statusText is display state the column asks for.
 For each ($row; $form.capacity)
 	$row.statusText:=$row.stateText
+	If ($row.id=$mechID)
+		$form.selMechanic:=$row
+	End if
 End for each
 $found:=False
 If ($form.selectedID>0)
