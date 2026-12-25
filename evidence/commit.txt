@@ -1,0 +1,5 @@
+branch: main
+tested source commit: 8e00fc4
+evidence commit: see this file's commit
+8e00fc4 Preserve mechanic selection across capacity refresh
+c2c87e7 Build Capacity Cockpit bicycle workshop 4D app
